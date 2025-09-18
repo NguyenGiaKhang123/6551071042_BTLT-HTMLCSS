@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>User Information Form</title>
+  <link rel="stylesheet" href="Q4.css">
+</head>
+<body>
+  <h2>User Information Form</h2>
+  <!-- Form dùng GET để xem dữ liệu hiển thị trên URL -->
+  <form action="" method="get">
+    <!-- Name -->
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <!-- Age (radio buttons) -->
+    <label>Age:</label><br>
+    <input type="radio" id="age1" name="age" value="<18">
+    <label for="age1"><18</label><br>
+    <input type="radio" id="age2" name="age" value="19-35">
+    <label for="age2">19-35</label><br>
+    <input type="radio" id="age3" name="age" value="36-48">
+    <label for="age3">36-48</label><br>
+    <input type="radio" id="age4" name="age" value=">49">
+    <label for="age4">>49</label><br><br>
+
+    <!-- Profession -->
+    <label for="profession">Profession:</label><br>
+    <input type="text" id="profession" name="profession" required><br><br>
+
+    <!-- Country (dropdown) -->
+    <label for="country">Country:</label><br>
+    <select id="country" name="country" required>
+      <option value="">--Select--</option>
+      <option value="Vietnam">Vietnam</option>
+      <option value="USA">USA</option>
+      <option value="UK">UK</option>
+      <option value="Japan">Japan</option>
+    </select><br><br>
+
+    <!-- Interests (checkboxes) -->
+    <label>Interests:</label><br>
+    <input type="checkbox" id="interest1" name="interests" value="Music">
+    <label for="interest1">Music</label><br>
+    <input type="checkbox" id="interest2" name="interests" value="Sports">
+    <label for="interest2">Sports</label><br>
+    <input type="checkbox" id="interest3" name="interests" value="Reading">
+    <label for="interest3">Reading</label><br>
+    <input type="checkbox" id="interest4" name="interests" value="Traveling">
+    <label for="interest4">Traveling</label><br><br>
+
+    <!-- How did the user find out (textarea) -->
+    <label for="found">How did you find out about the site?</label><br>
+    <textarea id="found" name="found" rows="4" cols="40"></textarea><br><br>
+
+    <!-- Submit -->
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>

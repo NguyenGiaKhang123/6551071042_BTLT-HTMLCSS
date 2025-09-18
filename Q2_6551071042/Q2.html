@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      border: 1px solid #333;
+      padding: 20px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    header .logo {
+      margin-bottom: 10px;
+    }
+    nav {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    nav a {
+      margin: 0 15px;
+      font-weight: bold;
+      text-decoration: underline;
+      color: black;
+    }
+    main {
+      display: flex;
+      justify-content: center;   /* căn giữa toàn bộ khối 2 cột */
+      gap: 60px;                 /* khoảng cách giữa 2 cột */
+      margin-bottom: 20px;
+    }
+
+    section {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* căn giữa theo chiều ngang */
+    text-align: center;  /* căn giữa văn bản */
+    }
+
+
+    section {
+      flex: 0 0 250px;           /* mỗi cột rộng 250px */
+    }
+    section:first-child {
+      border-right: 2px solid #aaa;
+      padding-right: 20px;
+    }
+    section:last-child {
+      padding-left: 20px;
+    }
+    section h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+    section p {
+      margin: 5px 0 12px 0;
+    }
+    footer {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+    footer a {
+      color: blue;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <!-- Thay ảnh logo của bạn ở đây -->
+        <img src="Logo UTC.png" alt="UTC2" height="60">
+      </div>
+      <h1>Home page</h1>
+      <p>Logo - UTC2</p>
+    </header>
+
+    <nav>
+      <a href="#">Presentation</a>
+      <a href="#">Studies</a>
+      <a href="#">Staff</a>
+    </nav>
+
+    <main>
+      <section>
+        <h2>News</h2>
+        <p><strong>News 1 – Date</strong><br>Description</p>
+        <p><strong>News 2 – Date</strong><br>Description</p>
+      </section>
+
+      <section>
+        <h2>Announcements</h2>
+        <p><strong>Open course 1</strong><br>Description</p>
+        <p><strong>Open course 2</strong><br>Description</p>
+      </section>
+    </main>
+
+    <footer>
+      Contact: <a href="mailto:info@university.com">info@university.com</a><br>
+      (c) University, 2025
+    </footer>
+  </div>
+</body>
+</html>
